@@ -104,7 +104,3 @@ Annexe : suggestions de nommage de fichiers à créer lors de la refactorisation
 - view/consoleRenderer.js
 - data/ (exemples .vcf)
 - tests/unit/*.test.js
-
-Merci de me dire si je dois :
-- ajouter ce fichier directement au wiki du dépôt (je peux le pousser sur le wiki), ou
-- créer le fichier `docs/Developer-Guide.md` dans le dépôt principal à la place.
